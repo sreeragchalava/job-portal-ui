@@ -45,7 +45,7 @@ job-portal-ui/
 ### Branching
 
 ```
-feature/add-job-filter-sidebar         # New features
+feature/add-job-filter-sidebar-sree         # New features
 fix/employer-route-redirect-loop       # Bug fixes
 docs/update-readme                     # Documentation only
 chore/upgrade-dependencies             # Maintenance, tooling
